@@ -1,0 +1,10 @@
+.users-box {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+}
+
+.user-block {
+    border: 1px solid #ccc;
+    padding: 12px;
+}
